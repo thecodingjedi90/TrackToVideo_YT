@@ -1,0 +1,12 @@
+# Global Video Properties
+TRACK_TITLE==The Lost Sessions || যেহেতু মানব পরিবারের সকল
+VIDEO_DESCRIPTION==An archival collection of rare recordings
+ARTIST_NAME==By Pijush Kanti Sarkar
+# Year Of Recording
+YEAR_OF_RECORDING== Recorded in 1985
+# Watermark
+WATERMARK==কথা মালা (2026)
+# Track Mappings
+Track_01.aiff==Dummy Song Name 1 || যেহেতু মানব পরিবারের সকল
+Track_02.aiff==Dummy Song Name 2 || মানুষই ঈশ্বরের সন্তান
+Track_03.aiff==Dummy Song Name 3 || সদস্যের সমান ও

@@ -1,0 +1,18 @@
+# Audio Tracks
+*.aiff
+*.aif
+*.wav
+*.mp3
+*.flac
+
+# Video Output
+*.mp4
+*.mkv
+
+# Temporary/Generated script files
+ffmpeg_list.txt
+preview_cover.png
+*_Description.txt
+
+# OS system files
+.DS_Store
